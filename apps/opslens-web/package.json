@@ -19,25 +19,25 @@
     "@repo/ui": "workspace:*",
     "@repo/utils": "workspace:*",
     "@repo/zustand": "workspace:*",
-    "chart.js": "^4.5.1",
-    "lucide-react": "^0.542.0",
-    "next": "^15.3.1",
-    "next-auth": "^4.24.14",
+    "chart.js": "^4.6.2",
+    "lucide-react": "^1.84.0",
+    "next": "^16.4.6",
+    "next-auth": "^4.24.15",
     "next-themes": "^0.4.6",
-    "next-intl": "^4.0.0",
+    "next-intl": "^4.16.2",
     "qrcode.react": "^4.2.0",
-    "react": "^19.0.0",
-    "react-chartjs-2": "^5.3.0",
-    "react-dom": "^19.0.0"
+    "react": "^19.3.1",
+    "react-chartjs-2": "^6.0.0",
+    "react-dom": "^19.3.1"
   },
   "devDependencies": {
     "@repo/eslint-config": "workspace:*",
-    "@types/node": "^22.13.5",
-    "@types/react": "^19.0.10",
-    "@types/react-dom": "^19.0.4",
-    "autoprefixer": "^10.4.21",
-    "postcss": "^8.5.3",
-    "tailwindcss": "^3.4.17",
-    "tsx": "^4.20.6"
+    "@types/node": "^26.6.11",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "autoprefixer": "^10.7.1",
+    "postcss": "^8.5.34",
+    "tailwindcss": "^4.3.5",
+    "tsx": "^4.23.15"
   }
 }

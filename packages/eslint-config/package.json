@@ -18,10 +18,10 @@
     "lint": "eslint . --max-warnings=0"
   },
   "dependencies": {
-    "@eslint/js": "^9.35.0",
-    "@next/eslint-plugin-next": "^15.3.1",
-    "eslint-config-prettier": "^10.1.8",
-    "globals": "^16.4.0",
-    "typescript-eslint": "^8.43.0"
+    "@eslint/js": "^10.0.1",
+    "@next/eslint-plugin-next": "^16.4.6",
+    "eslint-config-prettier": "^10.1.9",
+    "globals": "^17.14.0",
+    "typescript-eslint": "^8.74.0"
   }
 }
